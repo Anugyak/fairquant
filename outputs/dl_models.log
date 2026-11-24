@@ -1,0 +1,8 @@
+download_path: ~/.insightface/models/buffalo_s
+Downloading ~/.insightface/models/buffalo_s.zip from https://github.com/deepinsight/insightface/releases/download/model-zoo/buffalo_s.zip...
+
+OK buffalo_s ~/.insightface/models/buffalo_s
+download_path: ~/.insightface/models/antelopev2
+Downloading ~/.insightface/models/antelopev2.zip from https://github.com/deepinsight/insightface/releases/download/model-zoo/antelopev2.zip...
+
+OK antelopev2 ~/.insightface/models/antelopev2

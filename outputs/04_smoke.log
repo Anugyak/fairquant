@@ -1,0 +1,19 @@
+gallery 13233 imgs  {'Caucasian': np.int64(7865), 'Unknown': np.int64(3610), 'Asian': np.int64(914), 'African': np.int64(724), 'Indian': np.int64(120)}
+  eval[Caucasian] = 128 images
+  eval[African] = 128 images
+  eval[Asian] = 128 images
+  eval[Indian] = 120 images
+  caucasian_only   s0  Cauc=0.175%  Afri=0.194%  Asia=0.180%  Indi=0.178%   ratio=1.11  (31s)
+  african_only     s0  Cauc=0.148%  Afri=0.163%  Asia=0.151%  Indi=0.148%   ratio=1.10  (64s)
+
+=== condition x group clipping rate (%), mean over seeds ===
+                clip__Caucasian  clip__African  clip__Asian  clip__Indian
+condition                                                                
+african_only             0.1479         0.1632       0.1507        0.1484
+caucasian_only           0.1747         0.1943       0.1801        0.1777
+
+=== H1 test: own-group vs other-group clipping ===
+  caucasian_only   own=0.1747%  others(mean)=0.1840%  -> SUPPORTS H1
+  african_only     own=0.1632%  others(mean)=0.1490%  -> contradicts H1
+
+wrote ~/in-progress/maya/fairquant/outputs/clipping_results.csv (2 rows, 64s)

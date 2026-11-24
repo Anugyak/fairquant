@@ -1,0 +1,4 @@
+=== REAL face calibration, FP32 weights, per-layer act quant ===
+  A8: cos=-0.0035
+  A6: cos=0.5055
+  A4: cos=-0.0376

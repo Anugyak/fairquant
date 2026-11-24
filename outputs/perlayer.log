@@ -1,0 +1,7 @@
+=== per-layer activation quant, FP32 weights ===
+  A8: cos=0.1893  nranges=54
+  A6: cos=0.3583  nranges=54
+  A4: cos=-0.0018  nranges=54
+  A3: cos=-0.0218  nranges=54
+=== does CALIBRATION SET change the result? (A4, FP32 w) ===
+  calibA vs calibB cosine = 0.3166  (1.0 => calibration had NO effect)

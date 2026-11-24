@@ -1,0 +1,3 @@
+=== FIXED: per-layer act quant, FP32 weights ===
+  pct=99.99: A8=0.0159  A6=0.9802  A4=0.5340  A3=-0.0098   skipped=4
+  pct=99.9: A8=0.0159  A6=0.9930  A4=0.7941  A3=-0.0033   skipped=4

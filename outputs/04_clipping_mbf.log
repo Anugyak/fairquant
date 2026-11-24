@@ -1,0 +1,41 @@
+model: mobilefacenet  (~/.insightface/models/buffalo_s/w600k_mbf.onnx)
+gallery 13233 imgs  {'Caucasian': np.int64(7865), 'Unknown': np.int64(3610), 'Asian': np.int64(914), 'African': np.int64(724), 'Indian': np.int64(120)}
+  eval[Caucasian] = 256 images
+  eval[African] = 256 images
+  eval[Asian] = 256 images
+  eval[Indian] = 120 images
+  balanced         s0  Cauc=0.163%  Afri=0.178%  Asia=0.165%  Indi=0.162%   ratio=1.10  (10s)
+  balanced         s1  Cauc=0.166%  Afri=0.181%  Asia=0.169%  Indi=0.165%   ratio=1.10  (19s)
+  balanced         s2  Cauc=0.167%  Afri=0.183%  Asia=0.170%  Indi=0.167%   ratio=1.10  (26s)
+  caucasian_only   s0  Cauc=0.176%  Afri=0.194%  Asia=0.180%  Indi=0.176%   ratio=1.10  (33s)
+  caucasian_only   s1  Cauc=0.175%  Afri=0.193%  Asia=0.179%  Indi=0.176%   ratio=1.10  (39s)
+  caucasian_only   s2  Cauc=0.171%  Afri=0.188%  Asia=0.174%  Indi=0.171%   ratio=1.10  (47s)
+  african_only     s0  Cauc=0.159%  Afri=0.170%  Asia=0.160%  Indi=0.157%   ratio=1.09  (55s)
+  african_only     s1  Cauc=0.159%  Afri=0.170%  Asia=0.160%  Indi=0.156%   ratio=1.09  (62s)
+  african_only     s2  Cauc=0.158%  Afri=0.169%  Asia=0.159%  Indi=0.155%   ratio=1.09  (69s)
+  asian_only       s0  Cauc=0.169%  Afri=0.183%  Asia=0.170%  Indi=0.167%   ratio=1.10  (76s)
+  asian_only       s1  Cauc=0.167%  Afri=0.183%  Asia=0.170%  Indi=0.167%   ratio=1.10  (84s)
+  asian_only       s2  Cauc=0.167%  Afri=0.182%  Asia=0.169%  Indi=0.166%   ratio=1.10  (95s)
+  skewed_5p9to1    s0  Cauc=0.172%  Afri=0.189%  Asia=0.176%  Indi=0.173%   ratio=1.10  (102s)
+  skewed_5p9to1    s1  Cauc=0.171%  Afri=0.187%  Asia=0.174%  Indi=0.170%   ratio=1.10  (109s)
+  skewed_5p9to1    s2  Cauc=0.170%  Afri=0.186%  Asia=0.173%  Indi=0.170%   ratio=1.10  (116s)
+  random           s0  Cauc=0.173%  Afri=0.190%  Asia=0.176%  Indi=0.173%   ratio=1.10  (124s)
+  random           s1  Cauc=0.169%  Afri=0.185%  Asia=0.172%  Indi=0.169%   ratio=1.10  (131s)
+  random           s2  Cauc=0.174%  Afri=0.192%  Asia=0.178%  Indi=0.174%   ratio=1.10  (139s)
+
+=== condition x group clipping rate (%), mean over seeds ===
+                clip__Caucasian  clip__African  clip__Asian  clip__Indian
+condition                                                                
+african_only             0.1585         0.1697       0.1596        0.1561
+asian_only               0.1677         0.1829       0.1694        0.1665
+balanced                 0.1656         0.1808       0.1681        0.1645
+caucasian_only           0.1738         0.1917       0.1778        0.1744
+random                   0.1719         0.1890       0.1753        0.1720
+skewed_5p9to1            0.1709         0.1874       0.1741        0.1708
+
+=== H1 test: own-group vs other-group clipping ===
+  caucasian_only   own=0.1738%  others(mean)=0.1813%  -> SUPPORTS H1
+  african_only     own=0.1697%  others(mean)=0.1581%  -> contradicts H1
+  asian_only       own=0.1694%  others(mean)=0.1723%  -> SUPPORTS H1
+
+wrote ~/in-progress/maya/fairquant/outputs/clipping_mobilefacenet.csv (18 rows, 139s)

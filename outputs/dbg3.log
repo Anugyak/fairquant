@@ -1,0 +1,5 @@
+  quantizing first  1 tensors: cos=1.0000
+  quantizing first  2 tensors: cos=0.9998
+  quantizing first  5 tensors: cos=0.9733
+  quantizing first 10 tensors: cos=0.7503
+  quantizing first 54 tensors: cos=0.2147

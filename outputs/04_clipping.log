@@ -1,0 +1,40 @@
+gallery 13233 imgs  {'Caucasian': np.int64(7865), 'Unknown': np.int64(3610), 'Asian': np.int64(914), 'African': np.int64(724), 'Indian': np.int64(120)}
+  eval[Caucasian] = 256 images
+  eval[African] = 256 images
+  eval[Asian] = 256 images
+  eval[Indian] = 120 images
+  balanced         s0  Cauc=0.149%  Afri=0.177%  Asia=0.157%  Indi=0.156%   ratio=1.19  (77s)
+  balanced         s1  Cauc=0.151%  Afri=0.180%  Asia=0.160%  Indi=0.160%   ratio=1.19  (149s)
+  balanced         s2  Cauc=0.146%  Afri=0.174%  Asia=0.155%  Indi=0.154%   ratio=1.19  (209s)
+  caucasian_only   s0  Cauc=0.160%  Afri=0.192%  Asia=0.170%  Indi=0.170%   ratio=1.20  (274s)
+  caucasian_only   s1  Cauc=0.157%  Afri=0.188%  Asia=0.167%  Indi=0.166%   ratio=1.19  (338s)
+  caucasian_only   s2  Cauc=0.150%  Afri=0.179%  Asia=0.159%  Indi=0.159%   ratio=1.20  (403s)
+  african_only     s0  Cauc=0.138%  Afri=0.163%  Asia=0.145%  Indi=0.145%   ratio=1.19  (480s)
+  african_only     s1  Cauc=0.132%  Afri=0.156%  Asia=0.140%  Indi=0.139%   ratio=1.18  (549s)
+  african_only     s2  Cauc=0.135%  Afri=0.160%  Asia=0.143%  Indi=0.142%   ratio=1.19  (619s)
+  asian_only       s0  Cauc=0.152%  Afri=0.180%  Asia=0.160%  Indi=0.159%   ratio=1.19  (690s)
+  asian_only       s1  Cauc=0.152%  Afri=0.181%  Asia=0.160%  Indi=0.160%   ratio=1.19  (762s)
+  asian_only       s2  Cauc=0.151%  Afri=0.180%  Asia=0.159%  Indi=0.158%   ratio=1.19  (823s)
+  skewed_5p9to1    s0  Cauc=0.157%  Afri=0.188%  Asia=0.166%  Indi=0.166%   ratio=1.19  (889s)
+  skewed_5p9to1    s1  Cauc=0.153%  Afri=0.183%  Asia=0.162%  Indi=0.162%   ratio=1.19  (957s)
+  skewed_5p9to1    s2  Cauc=0.154%  Afri=0.184%  Asia=0.163%  Indi=0.163%   ratio=1.19  (1033s)
+  random           s0  Cauc=0.157%  Afri=0.187%  Asia=0.166%  Indi=0.166%   ratio=1.19  (1107s)
+  random           s1  Cauc=0.152%  Afri=0.182%  Asia=0.162%  Indi=0.161%   ratio=1.20  (1177s)
+  random           s2  Cauc=0.154%  Afri=0.184%  Asia=0.163%  Indi=0.162%   ratio=1.19  (1249s)
+
+=== condition x group clipping rate (%), mean over seeds ===
+                clip__Caucasian  clip__African  clip__Asian  clip__Indian
+condition                                                                
+african_only             0.1349         0.1599       0.1426        0.1419
+asian_only               0.1516         0.1805       0.1597        0.1591
+balanced                 0.1488         0.1771       0.1571        0.1565
+caucasian_only           0.1557         0.1861       0.1655        0.1651
+random                   0.1543         0.1843       0.1638        0.1631
+skewed_5p9to1            0.1549         0.1848       0.1639        0.1635
+
+=== H1 test: own-group vs other-group clipping ===
+  caucasian_only   own=0.1557%  others(mean)=0.1722%  -> SUPPORTS H1
+  african_only     own=0.1599%  others(mean)=0.1398%  -> contradicts H1
+  asian_only       own=0.1597%  others(mean)=0.1637%  -> SUPPORTS H1
+
+wrote ~/in-progress/maya/fairquant/outputs/clipping_results.csv (18 rows, 1250s)

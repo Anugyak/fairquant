@@ -1,0 +1,6 @@
+  A8, first  1 tensors quantized: cos=1.0000
+  A8, first  3 tensors quantized: cos=0.9987
+  A8, first  6 tensors quantized: cos=0.7697
+  A8, first 12 tensors quantized: cos=0.3377
+  A8, first 24 tensors quantized: cos=-0.0020
+  A8, first 54 tensors quantized: cos=-0.0079

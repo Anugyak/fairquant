@@ -1,0 +1,73 @@
+loading gallery from data_train-00000-of-00001.parquet ...
+  13233 images, 5749 identities  (3s)
+aligning faces (SCRFD + ArcFace 5-point) ...
+~/in-progress/maya/fairquant/.venv/lib/python3.13/site-packages/insightface/utils/face_align.py:23: FutureWarning: `estimate` is deprecated since version 0.26 and will be removed in version 2.2. Please use `SimilarityTransform.from_estimate` class constructor instead.
+  tform.estimate(lmk, dst)
+  aligned 500/13233  fallbacks=0  (33s)
+  aligned 1000/13233  fallbacks=2  (63s)
+  aligned 1500/13233  fallbacks=2  (94s)
+  aligned 2000/13233  fallbacks=2  (125s)
+  aligned 2500/13233  fallbacks=2  (158s)
+  aligned 3000/13233  fallbacks=3  (191s)
+  aligned 3500/13233  fallbacks=6  (223s)
+  aligned 4000/13233  fallbacks=6  (259s)
+  aligned 4500/13233  fallbacks=6  (295s)
+  aligned 5000/13233  fallbacks=6  (327s)
+  aligned 5500/13233  fallbacks=6  (359s)
+  aligned 6000/13233  fallbacks=6  (391s)
+  aligned 6500/13233  fallbacks=6  (423s)
+  aligned 7000/13233  fallbacks=9  (455s)
+  aligned 7500/13233  fallbacks=10  (488s)
+  aligned 8000/13233  fallbacks=11  (522s)
+  aligned 8500/13233  fallbacks=13  (554s)
+  aligned 9000/13233  fallbacks=13  (586s)
+  aligned 9500/13233  fallbacks=13  (618s)
+  aligned 10000/13233  fallbacks=13  (651s)
+  aligned 10500/13233  fallbacks=14  (683s)
+  aligned 11000/13233  fallbacks=16  (715s)
+  aligned 11500/13233  fallbacks=17  (747s)
+  aligned 12000/13233  fallbacks=17  (779s)
+  aligned 12500/13233  fallbacks=17  (813s)
+  aligned 13000/13233  fallbacks=18  (847s)
+  aligned (13233, 112, 112, 3), center-crop fallbacks=18
+classifying race on cpu ...
+W1122 11:50:03.658000 94205 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+
+  classified 1000/13233  (907s)
+  classified 2000/13233  (951s)
+  classified 3000/13233  (992s)
+  classified 4000/13233  (1035s)
+  classified 5000/13233  (1079s)
+  classified 6000/13233  (1123s)
+  classified 7000/13233  (1164s)
+  classified 8000/13233  (1205s)
+  classified 9000/13233  (1246s)
+  classified 10000/13233  (1287s)
+  classified 11000/13233  (1327s)
+  classified 12000/13233  (1368s)
+  classified 13000/13233  (1409s)
+  classified 13233/13233  (1418s)
+{
+  "n_images": 13233,
+  "n_identities": 5749,
+  "align_fallbacks": 18,
+  "fairface_class_counts": {
+    "White": 3299,
+    "Middle Eastern": 1116,
+    "Black": 418,
+    "East Asian": 331,
+    "Unknown": 241,
+    "Latino_Hispanic": 183,
+    "Southeast Asian": 88,
+    "Indian": 73
+  },
+  "rfw_group_counts": {
+    "Caucasian": 3299,
+    "Unknown": 1540,
+    "Asian": 419,
+    "African": 418,
+    "Indian": 73
+  },
+  "mean_confidence": 0.8252136370771409,
+  "elapsed_s": 1428.7
+}

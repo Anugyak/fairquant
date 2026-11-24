@@ -1,0 +1,5 @@
+W4 weights only    cos=0.1993
+A4 acts only       cos=0.9750
+W4A4 both          cos=0.1986
+W8A4               cos=0.9613
+W4A8               cos=0.1992

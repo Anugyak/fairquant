@@ -1,0 +1,19 @@
+  eval[Caucasian] = 256 of 7865
+  eval[African] = 256 of 724
+  eval[Asian] = 256 of 914
+  eval[Indian] = 60 of 120
+GLOBAL balanced range:
+   Caucasian  0.1450%
+   African    0.1723%
+   Asian      0.1532%
+   Indian     0.1716%
+   ratio_max_min = 1.1881
+
+PER-GROUP ranges (each group evaluated against a range calibrated on itself):
+   Caucasian  0.1582%
+   African    0.1498%
+   Asian      0.1543%
+   Indian     0.1862%
+   ratio_max_min = 1.2434
+
+   => global ratio 1.1881 -> per-group ratio 1.2434

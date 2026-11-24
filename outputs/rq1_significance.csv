@@ -1,0 +1,10 @@
+bits,metric,effect_range,seed_noise_sd,effect_over_noise,perm_p,best_condition,worst_condition
+4,std_accuracy,0.00467,0.01423,0.33,0.8,balanced,caucasian_only
+4,max_group_gap,0.00954,0.0371,0.26,0.8045,balanced,caucasian_only
+4,overall_accuracy,0.00218,0.00348,0.63,0.615,caucasian_only,balanced
+6,std_accuracy,0.00016,0.00026,0.61,0.5955,caucasian_only,balanced
+6,max_group_gap,0.00033,0.00067,0.5,0.7045,caucasian_only,balanced
+6,overall_accuracy,9e-05,0.00012,0.77,0.609,caucasian_only,balanced
+8,std_accuracy,0.0,0.0,,1.0,balanced,balanced
+8,max_group_gap,0.0,0.0,,1.0,balanced,balanced
+8,overall_accuracy,0.0,0.0,,1.0,balanced,balanced

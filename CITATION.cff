@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or its findings, please cite it as below."
+title: "fairquant: demographic calibration bias in quantized face recognition"
+abstract: >-
+  An empirical study of whether the demographic composition of a post-training
+  quantization calibration set controls which demographic subgroup a compressed
+  face recognition model damages. Across three pretrained models, two training
+  corpora, and six calibration conditions, the subgroup damage ordering is
+  invariant to calibration composition and is instead a fixed property of the
+  model.
+authors:
+  - family-names: Khadka
+    given-names: Anugya
+    affiliation: University of North Texas
+repository-code: "https://github.com/USERNAME/fairquant"
+license: MIT
+keywords:
+  - face recognition
+  - model compression
+  - post-training quantization
+  - algorithmic fairness
+  - demographic bias
+date-released: 2026-11-25

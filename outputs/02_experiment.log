@@ -1,0 +1,34 @@
+gallery: 13233 imgs  groups={'Caucasian': np.int64(7865), 'Unknown': np.int64(3610), 'Asian': np.int64(914), 'African': np.int64(724), 'Indian': np.int64(120)}
+protocol=balanced  pairs=7324  groups={'Caucasian': np.int64(2000), 'African': np.int64(2000), 'Asian': np.int64(2000), 'Indian': np.int64(1324)}
+  unique eval images: 4240
+  calibration excludes 6517 gallery images (leakage guard)
+
+=== FP32 baseline ===
+  acc=0.9997 thr=0.2964 d'=8.594 STD=0.0002 SER=500.00 FDR=0.9990
+    African      n= 2000 acc=0.9995 FMR=0.0010 FNMR=0.0000 d'=7.290
+    Asian        n= 2000 acc=1.0000 FMR=0.0000 FNMR=0.0000 d'=9.649
+    Caucasian    n= 2000 acc=0.9995 FMR=0.0000 FNMR=0.0010 d'=10.175
+    Indian       n= 1324 acc=1.0000 FMR=0.0000 FNMR=0.0000 d'=8.319
+[1/54] balanced         W8 s0  acc=0.9997 STD=0.0002 SER= 500.00 FDR=0.9990 drift=0.093  (392s)
+[2/54] balanced         W8 s1  acc=0.9997 STD=0.0002 SER= 500.00 FDR=0.9990 drift=0.092  (604s)
+[3/54] balanced         W8 s2  acc=0.9997 STD=0.0002 SER= 500.00 FDR=0.9990 drift=0.093  (805s)
+[4/54] balanced         W6 s0  acc=0.9993 STD=0.0004 SER=1000.00 FDR=0.9990 drift=0.425  (1007s)
+[5/54] balanced         W6 s1  acc=0.9992 STD=0.0010 SER=2500.00 FDR=0.9975 drift=0.416  (1206s)
+[6/54] balanced         W6 s2  acc=0.9992 STD=0.0006 SER=1500.00 FDR=0.9985 drift=0.431  (1407s)
+[7/54] balanced         W4 s0  acc=0.6189 STD=0.0440 SER=   1.33 FDR=0.8755 drift=1.401  (1610s)
+[8/54] balanced         W4 s1  acc=0.6109 STD=0.0763 SER=   1.74 FDR=0.9002 drift=1.401  (1813s)
+[9/54] balanced         W4 s2  acc=0.6187 STD=0.0422 SER=   1.32 FDR=0.8760 drift=1.401  (6751s)
+[10/54] caucasian_only   W8 s0  acc=0.9997 STD=0.0002 SER= 500.00 FDR=0.9990 drift=0.096  (6909s)
+[11/54] caucasian_only   W8 s1  acc=0.9997 STD=0.0002 SER= 500.00 FDR=0.9990 drift=0.094  (11045s)
+[12/54] caucasian_only   W8 s2  acc=0.9997 STD=0.0002 SER= 500.00 FDR=0.9990 drift=0.095  (11199s)
+[13/54] caucasian_only   W6 s0  acc=0.9990 STD=0.0004 SER=   3.00 FDR=0.9980 drift=0.445  (11363s)
+[14/54] caucasian_only   W6 s1  acc=0.9990 STD=0.0007 SER=2000.00 FDR=0.9980 drift=0.423  (11520s)
+[15/54] caucasian_only   W6 s2  acc=0.9993 STD=0.0004 SER=1000.00 FDR=0.9990 drift=0.426  (11678s)
+[16/54] caucasian_only   W4 s0  acc=0.6120 STD=0.0684 SER=   1.61 FDR=0.8888 drift=1.402  (11832s)
+[17/54] caucasian_only   W4 s1  acc=0.6166 STD=0.0582 SER=   1.49 FDR=0.8965 drift=1.401  (11985s)
+[18/54] caucasian_only   W4 s2  acc=0.6133 STD=0.0499 SER=   1.37 FDR=0.8920 drift=1.402  (15607s)
+[19/54] african_only     W8 s0  acc=0.9997 STD=0.0002 SER= 500.00 FDR=0.9990 drift=0.087  (30440s)
+[20/54] african_only     W8 s1  acc=0.9997 STD=0.0002 SER= 500.00 FDR=0.9990 drift=0.087  (36400s)
+[21/54] african_only     W8 s2  acc=0.9997 STD=0.0002 SER= 500.00 FDR=0.9990 drift=0.087  (36586s)
+[22/54] african_only     W6 s0  acc=0.9993 STD=0.0006 SER=1500.00 FDR=0.9985 drift=0.383  (36796s)
+[23/54] african_only     W6 s1  acc=0.9993 STD=0.0006 SER=1500.00 FDR=0.9985 drift=0.383  (37093s)
